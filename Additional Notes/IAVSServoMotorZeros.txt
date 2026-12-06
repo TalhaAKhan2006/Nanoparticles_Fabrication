@@ -1,0 +1,6 @@
+Base - 1500
+Shoulder - 1710
+Elbow - 1250
+Wrist - 1650
+
+Gripper --> 1000 --> Open Gripper condition 
