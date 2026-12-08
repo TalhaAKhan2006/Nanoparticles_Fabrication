@@ -1,0 +1,56 @@
+{
+  "camera_index": 1,
+  "camera_hfov_deg": 65.0,
+  "frame_width": 640,
+  "frame_height": 480,
+  "calibration_file": "calibration.yaml",
+  "calib_resolution": [
+    640,
+    480
+  ],
+  "undistort_frame": true,
+  "positioning_tag_size_cm": 5.0,
+  "object_tag_size_cm": 5.0,
+  "corner_to_corner_distance_cm": 25.0,
+  "positioning_tag_ids": {
+    "BL": 0,
+    "BR": 1,
+    "TR": 2,
+    "TL": 3
+  },
+  "object_tag_id": 4,
+  "reference_corner": "BL",
+  "object_target_point": "center",
+  "pose_mode": "3d_pnp",
+  "auto_square_coords": true,
+  "origin_corner": "BL",
+  "origin_xyz_cm": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "corner_xyz_cm": {
+    "BL": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "BR": [
+      25.0,
+      0.0,
+      0.0
+    ],
+    "TR": [
+      25.0,
+      25.0,
+      0.0
+    ],
+    "TL": [
+      0.0,
+      25.0,
+      0.0
+    ]
+  },
+  "camera_matrix": null,
+  "dist_coeffs": null
+}
