@@ -9,7 +9,7 @@
     480
   ],
   "undistort_frame": true,
-  "pose_mode": "planar",
+  "pose_mode": "3d_pnp",
   "tag_xyz_cm": {
     "0": [
       0.0,
