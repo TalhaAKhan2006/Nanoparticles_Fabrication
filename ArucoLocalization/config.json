@@ -9,48 +9,27 @@
     480
   ],
   "undistort_frame": true,
-  "positioning_tag_size_cm": 5.0,
-  "object_tag_size_cm": 5.0,
-  "corner_to_corner_distance_cm": 25.0,
-  "positioning_tag_ids": {
-    "BL": 0,
-    "BR": 1,
-    "TR": 2,
-    "TL": 3
-  },
-  "object_tag_id": 4,
-  "reference_corner": "BL",
-  "object_target_point": "center",
-  "pose_mode": "3d_pnp",
-  "auto_square_coords": true,
-  "origin_corner": "BL",
-  "origin_xyz_cm": [
-    0.0,
-    0.0,
-    0.0
-  ],
-  "corner_xyz_cm": {
-    "BL": [
+  "pose_mode": "planar",
+  "tag_xyz_cm": {
+    "0": [
       0.0,
       0.0,
       0.0
     ],
-    "BR": [
+    "1": [
       25.0,
       0.0,
       0.0
     ],
-    "TR": [
+    "2": [
       25.0,
       25.0,
       0.0
     ],
-    "TL": [
+    "3": [
       0.0,
       25.0,
       0.0
     ]
-  },
-  "camera_matrix": null,
-  "dist_coeffs": null
+  }
 }
